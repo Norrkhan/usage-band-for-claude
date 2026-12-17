@@ -76,4 +76,8 @@ All the chimes are synthesized by [scripts/make_chimes.py](scripts/make_chimes.p
 
 ## License
 
-[MIT](LICENSE)
+Copyright (C) 2026 Norrkhan
+
+usage-band-for-claude is free software under the [GNU General Public License](LICENSE), version 3 or any later version. It comes with no warranty.
+
+Versions up to 0.4.0 were released under the MIT license.
